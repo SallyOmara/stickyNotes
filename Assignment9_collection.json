@@ -1,0 +1,576 @@
+{
+  "info": {
+    "_postman_id": "d60e7e55-2826-4d84-95c4-97588d0be813",
+    "name": "Assignment9_collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46661261"
+  },
+  "item": [
+    {
+      "name": "Users APIs",
+      "item": [
+        {
+          "name": "Signup",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"sally\",\r\n  \"email\": \"sally@test.com\",\r\n  \"password\": \"sally@123\",\r\n  \"phone\": \"01012345678\",\r\n  \"age\": 27\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/signup",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n   \"email\": \"sally@test.com\",\r\n  \"password\": \"sally@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg1MTIyNGUxZmZmYzU5NTYyZGY4NTUiLCJpYXQiOjE3NzAzOTQzMTYsImV4cCI6MTc3MDM5NzkxNn0._mKIu8BS6CUB75ogJ1dOpa0Ip_B7YX4Ehs75GoURGXw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"updated\",\r\n  \"email\": \"updated@email.com\",\r\n  \"phone\": \"01012345678\",\r\n  \"age\": 55\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/update-user",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "update-user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg1MTIyNGUxZmZmYzU5NTYyZGY4NTUiLCJpYXQiOjE3NzAzOTQzMTYsImV4cCI6MTc3MDM5NzkxNn0._mKIu8BS6CUB75ogJ1dOpa0Ip_B7YX4Ehs75GoURGXw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/delete-user",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "delete-user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get User Data",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzAzOTczODAsImV4cCI6MTc3MDQwMDk4MH0.GXeIfwTZbLnmxV0NHDN53_-EC3VyN0gLW5QPUajParw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/users/get-user-data",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "users",
+                "get-user-data"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Notes APIs",
+      "item": [
+        {
+          "name": "Create Note",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\" : \"Note12\",\r\n  \"content\" : \"Workout Plan\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/notes/add-note",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "add-note"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Note Fields",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDA3OTAsImV4cCI6MTc3MDQwNDM5MH0.a8bRtfIvQPVqq6zOFm9JJD2h2mbOEe-gSUVHJ4-Q0pc",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\" : \"updated note1\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/notes/update-note/69862cdff44b331162149124",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "update-note",
+                "69862cdff44b331162149124"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Replace Note",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDA3OTAsImV4cCI6MTc3MDQwNDM5MH0.a8bRtfIvQPVqq6zOFm9JJD2h2mbOEe-gSUVHJ4-Q0pc",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\" : \"updated note1\",\r\n  \"content\" :\"testtest\",\r\n  \"userId\" : \"69861eaffee469610881e0c6\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/notes/replace-note/69862cdff44b331162149124",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "replace-note",
+                "69862cdff44b331162149124"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update all notes titles",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDQ1MDEsImV4cCI6MTc3MDQwODEwMX0.YONzG-22fBEgeuLB4HQfqAd4qI7sh0et6o1rpeTzWMU",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\" : \"Updated Titles\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/notes/update-all-notes-title/69862cdff44b331162149124",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "update-all-notes-title",
+                "69862cdff44b331162149124"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Single Note",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/delete-note/69863aa7dc0930b841249672",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "delete-note",
+                "69863aa7dc0930b841249672"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete all user notes",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/delete-all-notes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "delete-all-notes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get NotesData",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/get-user-notes/?page=2&limit=3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "get-user-notes",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "2"
+                },
+                {
+                  "key": "limit",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Note Data by ID",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/get-note-by-id/69864e87da0766a8012c8225",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "get-note-by-id",
+                "69864e87da0766a8012c8225"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Note by Content",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/get-note-by-content?content=Workout Plan",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "get-note-by-content"
+              ],
+              "query": [
+                {
+                  "key": "content",
+                  "value": "Workout Plan"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Notes Data With UserInfo",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/get-all-notes-userInfo",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "get-all-notes-userInfo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get note by title",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTg2MWVhZmZlZTQ2OTYxMDg4MWUwYzYiLCJpYXQiOjE3NzA0MDg2NTEsImV4cCI6MTc3MDQxMjI1MX0.c5T0SpD5P1nRBeB7UI7e-vRYZu70zpLK_Z_PMSXtEKw",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/notes/aggregate?title=Code Review Notes",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "notes",
+                "aggregate"
+              ],
+              "query": [
+                {
+                  "key": "title",
+                  "value": "Code Review Notes"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
